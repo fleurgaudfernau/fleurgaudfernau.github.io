@@ -248,4 +248,11 @@ Finding it hard to navigate the blooming field of fetal (and neonatal) brain MRI
 <td> <a href="https://github.com/amakropoulos/structural-pipeline-measures"> <i class="fas fa-link"></i></a>  </td>
 </tr>
 
+<tr>
+<td>EBGTrack</td>    
+<td>Subject management, processing pipelines, morphological feature extraction and growth trajectory analysis across cohorts</td>
+<td>Fetal and neonatal brain MRI</td>
+<td> <a href="https://github.com/AOU-Meyer-IRCCS/EBGTrack"> <i class="fas fa-link"></i></a>  </td>
+</tr>
+
  </table>
